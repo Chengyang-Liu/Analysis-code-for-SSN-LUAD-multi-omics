@@ -1,2 +1,2 @@
 # Analysis-code-for-Proteogenomics-of-Thymic-Carcinoma
-Proteomics, metabolomics, lipidomics data analysis code
+Genomics, Transcriptomics, Proteomics, and scRNA-seq data analysis code
